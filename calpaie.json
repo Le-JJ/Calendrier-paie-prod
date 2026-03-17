@@ -1,8 +1,8 @@
 {
-  "version": "1.0",
-  "url": "https://dub.sh/calpaie10",
+  "version": "1.0.1",
+  "url": "https://dub.sh/calpaie101",
   "changelog": [
-    "- Nouveau raccourci.\n",
+    "• Correction d'un bug empêchant la recherche automatique de mise à jour\n",
     "Profitez-bien de la dernière version de votre raccourci préféré !"
   ]
 }
